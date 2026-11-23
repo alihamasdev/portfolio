@@ -1,12 +1,14 @@
-import { type Metadata, type Viewport } from "next";
+import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from "@vercel/speed-insights/next";
+import type { Metadata, Viewport } from "next";
 import { Inter, Newsreader } from "next/font/google";
 
 import { BlurGradient } from "@/components/blur-gradient";
 import { Footer } from "@/components/footer";
 import { Menu } from "@/components/menu";
 import { CONTACT } from "@/lib/contact";
-import "@/styles/globals.css";
 import { ThemeProvider } from "@/lib/theme-provider";
+import "@/styles/globals.css";
 
 const inter = Inter({
 	subsets: ["latin"],
@@ -119,6 +121,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 					<BlurGradient />
 					<main className="flex w-full max-w-[min(calc(100vw-4rem),40rem)] flex-col px-2">{children}</main>
 					<Footer />
+					<Analytics />
+					<SpeedInsights />
 				</ThemeProvider>
 			</body>
 		</html>

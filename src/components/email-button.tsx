@@ -24,7 +24,7 @@ export function CopyEmailButton() {
 		<button
 			type="button"
 			onClick={handleCopy}
-			aria-label={copied ? "Email copied to clipboard" : "Copy email address"}
+			aria-label={copied ? "Email copied!" : "Copy my email"}
 			className="squircle group relative flex items-center justify-center gap-2 overflow-hidden bg-fg px-4 py-2.5 text-sm font-medium text-bg shadow-sm transition-[background-color,transform] duration-150 ease-spring hover:bg-fg/90 active:scale-[0.98]"
 		>
 			<span className="t-icon-swap" data-state={copied ? "b" : "a"}>

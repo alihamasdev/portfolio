@@ -72,7 +72,7 @@ export function Experience() {
 						<div className="flex flex-col gap-0.5">
 							<p className="text-xs font-medium tracking-wide text-muted">{experience.roles[0].period}</p>
 							<h3 className="text-lg font-semibold text-fg">
-								{experience.roles[0].role} <span className="font-normal text-muted/60">at</span>{" "}
+								{experience.roles[0].role} <span className="font-normal text-muted">at</span>{" "}
 								<span className="text-fg">{experience.name}</span>
 							</h3>
 						</div>
