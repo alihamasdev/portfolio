@@ -20,41 +20,35 @@ type ExperienceItem = {
 const experiences: ExperienceItem[] = [
 	{
 		name: "Rankpilot",
-		roles: [{ role: "Full-Stack Developer", period: "May 2025 - Jul 2026 · Remote" }],
+		roles: [{ role: "Frontend Developer", period: "May 2025 - Jul 2026 · Contract · Remote" }],
 		bullets: [
 			{
-				text: "Built customer-facing dashboard and rich-text editing workflows using React, TanStack Query, and Tiptap, cutting content production friction.",
+				text: "Rebuilt and refactored an AI-powered SEO SaaS frontend in React, TypeScript, and Tailwind CSS into a maintainable component system with reusable CVA primitives and consistent UI patterns.",
 			},
 			{
-				text: "Engineered OAuth integrations and automated synchronization for active merchant stores across Shopify and WordPress.",
+				text: "Built core customer-facing workflows including a Tiptap rich-text blog editor, Recharts analytics dashboards, and PostHog product analytics tracking.",
 			},
 			{
-				text: "Implemented Stripe subscription billing flows, webhooks, and customer analytics views with type-safe schemas.",
-				tooltip: "Handled full subscription lifecycles, automated invoice generation, and tier upgrade/downgrade logic.",
+				text: "Enhanced the AI content pipeline with multi-provider LLM failover (Anthropic primary with automatic OpenAI fallback) and an automated Sharp image optimization + Cloudflare R2 delivery pipeline.",
 			},
 			{
-				text: "Optimized application rendering performance and data table state management.",
-				tooltip: "Achieved sub-second dashboard load times and zero cumulative layout shift (CLS) across data-heavy views.",
+				text: "Contributed to CMS publishing integrations and configuration flows across WordPress, Webflow, and Shopify.",
 			},
 		],
-		stack: ["React", "TypeScript", "Express.js", "Node.js", "TanStack Query", "Stripe", "MongoDB", "Tailwind CSS"],
+		stack: ["React", "TypeScript", "Tailwind CSS", "Tiptap", "Recharts", "PostHog", "Cloudflare R2"],
 	},
 	{
 		name: "FOGO",
 		roles: [{ role: "Frontend Developer", period: "Nov 2024 - Dec 2024 · Freelance" }],
 		bullets: [
 			{
-				text: "Architected administrative dashboard UI with Next.js and shadcn/ui based on high-fidelity Figma specifications.",
+				text: "Built a responsive admin dashboard UI from Figma designs using Next.js, TypeScript, Tailwind CSS, and shadcn/ui.",
 			},
 			{
-				text: "Developed modular, type-safe data tables with server-side pagination, sorting, and dynamic multi-criteria filtering.",
-				tooltip: "Standardized table and filter primitives deployed across 15+ operational administration views.",
-			},
-			{
-				text: "Translated Figma design tokens into pixel-perfect, accessible, and responsive components adhering to WCAG standards.",
+				text: "Implemented modular data tables, management forms, and interactive views wired to structured mock JSON schemas ahead of backend API delivery.",
 			},
 		],
-		stack: ["Next.js", "TypeScript", "TanStack Query", "Axios", "Tailwind CSS", "shadcn/ui", "Figma"],
+		stack: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "Figma"],
 	},
 ];
 

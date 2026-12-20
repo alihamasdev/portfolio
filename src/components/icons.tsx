@@ -485,3 +485,37 @@ export function ExpoIcon(props: React.ComponentProps<"svg">) {
 		</svg>
 	);
 }
+
+export function ShadcnIcon(props: React.ComponentProps<"svg">) {
+	return (
+		<svg viewBox="0 0 256 256" fill="none" {...props}>
+			<rect width="256" height="256" rx="48" className="fill-[#09090b] dark:fill-stone-100" />
+			<line x1="208" y1="128" x2="128" y2="208" className="stroke-white dark:stroke-[#09090b]" strokeLinecap="round" strokeWidth="24" />
+			<line x1="192" y1="40" x2="40" y2="192" className="stroke-white dark:stroke-[#09090b]" strokeLinecap="round" strokeWidth="24" />
+		</svg>
+	);
+}
+
+export function DrizzleIcon(props: React.ComponentProps<"svg">) {
+	return (
+		<svg viewBox="0 0 160 160" fill="none" {...props}>
+			<rect width="160" height="160" rx="32" fill="#18181b" />
+			<rect x="44" y="64" width="14" height="50" rx="7" transform="rotate(24 44 64)" fill="#c5f74f" />
+			<rect x="74" y="48" width="14" height="66" rx="7" transform="rotate(24 74 48)" fill="#c5f74f" />
+			<rect x="104" y="48" width="14" height="66" rx="7" transform="rotate(24 104 48)" fill="#c5f74f" />
+			<rect x="130" y="64" width="14" height="50" rx="7" transform="rotate(24 130 64)" fill="#c5f74f" />
+		</svg>
+	);
+}
+
+export function PaperIcon(props: React.ComponentProps<"svg">) {
+	return (
+		<svg viewBox="0 0 64 64" fill="none" {...props}>
+			<rect width="64" height="64" rx="16" className="fill-[#111111] dark:fill-stone-100" />
+			<path
+				d="M22 46V18h12.5c5.8 0 9.5 3.4 9.5 8.7 0 5.4-3.7 8.8-9.5 8.8H28v10.5h-6Zm6-15.6h6c2.6 0 4.2-1.4 4.2-3.7s-1.6-3.7-4.2-3.7h-6v7.4Z"
+				className="fill-white dark:fill-[#111111]"
+			/>
+		</svg>
+	);
+}

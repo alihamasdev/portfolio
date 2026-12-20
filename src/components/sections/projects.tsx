@@ -1,6 +1,6 @@
-import { ArrowUpRight, FolderGit2 } from "lucide-react";
+import { ArrowUpRight, FolderGit2, Trophy } from "lucide-react";
 
-import { GithubIcon, RawaPayLogo, SafepayLogo, ZyvornLogo } from "@/components/icons";
+import { GithubIcon, XIcon, ZyvornLogo } from "@/components/icons";
 import { CONTACT } from "@/lib/contact";
 
 type Project = {
@@ -16,29 +16,14 @@ type Project = {
 
 const projects: Project[] = [
 	{
-		title: "Safepay Docs",
-		tagline: "Documentation & API Explorer",
-		description:
-			"Interactive AI ready developer documentation, Model Context Protocol (MCP) server and API explorer engine built specifically for Safepay's OpenAPI spec.",
-		badge: "Documentation",
-		liveUrl: "https://safepay.alihamas.pk",
-		repoUrl: "https://github.com/alihamasdev/safepay-docs",
-		tech: ["Next.js", "TypeScript", "OpenAPI"],
-		icon: (
-			<div className="flex size-14 items-center justify-center rounded-2xl bg-[#183b8c]/10 text-[#183b8c] shadow-md dark:bg-blue-500/15 dark:text-blue-400">
-				<SafepayLogo className="size-7" />
-			</div>
-		),
-	},
-	{
 		title: "Zyvorn",
-		tagline: "E-Commerce & Checkout UX",
+		tagline: "E-Commerce Storefront & Admin Panel",
 		description:
-			"Production-grade e-commerce application featuring seamless checkout flow, cart state management, and merchant inventory tools.",
-		badge: "Live Store",
+			"Client e-commerce storefront and merchant admin dashboard with product/inventory management, image cropping, cart state, and checkout UX.",
+		badge: "Client Project",
 		liveUrl: "https://zyvorn.alihamas.pk",
 		repoUrl: "https://github.com/alihamasdev/zyvorn.pk",
-		tech: ["Next.js", "Convex", "Turborepo", "TypeScript", "Tailwind CSS"],
+		tech: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Better Auth", "Tailwind CSS"],
 		icon: (
 			<div className="flex size-14 items-center justify-center rounded-2xl bg-amber-500/10 text-amber-600 shadow-md dark:text-amber-400">
 				<ZyvornLogo className="size-7" />
@@ -46,15 +31,32 @@ const projects: Project[] = [
 		),
 	},
 	{
-		title: "RawaPay",
-		tagline: "Pakistani Payment Rail SDK",
-		description: "Unified Node.js & TypeScript SDK for Pakistani payment gateways (JazzCash & Easypaisa) with HMAC signature validation.",
-		badge: "Open Source SDK",
-		repoUrl: "https://github.com/alihamasdev/rawapay",
-		tech: ["TypeScript", "HMAC-SHA256", "Turborepo"],
+		title: "Ghurki Cricket",
+		tagline: "Cricket Statistics & Analytics Platform",
+		description:
+			"Responsive cricket stats web app featuring batting, bowling, and fielding leaderboards, player profiles, interactive scorecards, and dynamic date/overs filters.",
+		badge: "Analytics",
+		liveUrl: "https://stats.alihamas.pk",
+		repoUrl: "https://github.com/alihamasdev/ghurki-cricket",
+		tech: ["React", "TypeScript", "tRPC", "TanStack Query", "TanStack Table", "Supabase"],
 		icon: (
 			<div className="flex size-14 items-center justify-center rounded-2xl bg-emerald-500/10 text-emerald-600 shadow-md dark:text-emerald-400">
-				<RawaPayLogo className="size-7" />
+				<Trophy className="size-7" />
+			</div>
+		),
+	},
+	{
+		title: "Twitter Clone",
+		tagline: "Full-Stack Social Media Web App",
+		description:
+			"Social platform with authentication, customizable profiles, follows, replies, likes, reposts, bookmarks, infinite scroll, optimistic updates, and image cropping.",
+		badge: "Social App",
+		liveUrl: "https://twitter.alihamas.pk",
+		repoUrl: "https://github.com/alihamasdev/twitter-clone",
+		tech: ["Next.js", "TypeScript", "Prisma", "Supabase", "TanStack Query", "shadcn/ui"],
+		icon: (
+			<div className="flex size-14 items-center justify-center rounded-2xl bg-fg/8 text-fg shadow-md">
+				<XIcon className="size-6" />
 			</div>
 		),
 	},

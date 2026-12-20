@@ -13,19 +13,23 @@ export function Hero() {
 
 			<div className="flex flex-col gap-4 text-base leading-relaxed text-pretty text-muted/95">
 				<p>
-					👋 Hey! I&apos;m a <strong className="font-semibold text-fg">{CONTACT.role}</strong> specializing in payment infrastructure,
-					design systems, and resilient web applications. Based in <strong className="font-semibold text-fg">{CONTACT.location} 🇵🇰</strong>,
-					I work <strong className="font-semibold text-fg">remotely</strong>.
+					👋 Hey! I&apos;m a <strong className="font-semibold text-fg">{CONTACT.role}</strong> focused on{" "}
+					<strong className="font-semibold text-fg">React</strong>, <strong className="font-semibold text-fg">Next.js</strong>,{" "}
+					<strong className="font-semibold text-fg">TanStack Start</strong>, and{" "}
+					<strong className="font-semibold text-fg">TypeScript</strong>. Based in{" "}
+					<strong className="font-semibold text-fg">{CONTACT.location} 🇵🇰</strong>.
 				</p>
 				<p>
-					I help startups and scaleups turn complex digital flows into solid, accessible, and polished products. I care deeply about{" "}
-					<strong className="font-semibold text-fg">developer experience</strong>,{" "}
-					<strong className="font-semibold text-fg">payment reliability</strong>, and refining every{" "}
+					I build production SaaS dashboards, reusable UI component systems, and modern web applications. I care deeply about{" "}
+					<strong className="font-semibold text-fg">UI craft</strong>,{" "}
+					<strong className="font-semibold text-fg">clean component architecture</strong>, and refining every{" "}
 					<strong className="font-semibold text-fg">interaction</strong>.
 				</p>
 				<p>
-					Deeply focused on the Pakistani fintech ecosystem, building modern <strong className="font-semibold text-fg">payment SDKs</strong>{" "}
-					and <strong className="font-semibold text-fg">AI-ready developer documentation</strong>.
+					I pair frontend engineering with modern TypeScript tools like <strong className="font-semibold text-fg">tRPC</strong>,{" "}
+					<strong className="font-semibold text-fg">Prisma</strong>, <strong className="font-semibold text-fg">Supabase</strong>,{" "}
+					<strong className="font-semibold text-fg">Convex</strong>, and <strong className="font-semibold text-fg">Better Auth</strong> to
+					ship complete products end-to-end.
 				</p>
 			</div>
 
